@@ -2,7 +2,7 @@
 
 A powerful command-line tool to download podcast episodes from [Talk Python FM](https://talkpython.fm/). Features progress bars, interactive menus, and flexible episode selection options.
 
-## Features
+## 🚀 Features
 
 - 🚀 **Progress bars** for each download with file size and speed indicators
 - 📁 **Smart duplicate detection** - skips already downloaded files
@@ -11,6 +11,11 @@ A powerful command-line tool to download podcast episodes from [Talk Python FM](
 - 🔧 **Professional filename format** - `Episode_XXX_Episode_Title.mp3`
 - 💻 **CLI and interactive modes** - suitable for automation and manual use
 - 🛡️ **Robust error handling** - graceful handling of network issues
+- 🌐 **Web scraping** with requests and regex for reliable episode extraction
+
+## 🔍 Popular Keywords
+
+Python podcast downloader, Talk Python FM download, MP3 downloader CLI, audio scraping tool, Python CLI tool, podcast automation, episode downloader with progress bars
 
 ## Installation
 
